@@ -1,16 +1,85 @@
-# React + Vite
+# Aura AI Assistant 🤖✨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium AI Personal Assistant with voice, video, and task management capabilities. Built with React, Vite, and Supabase.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🎯 **Smart Task Management** - Create, manage, and sync tasks across all devices
+- 💬 **AI Chat Assistant** - Interactive chat with AI responses and text-to-speech
+- 🎭 **Video Avatar** - Animated AI avatar with advanced lipsync
+- 🎙️ **Voice Cloning Lab** - Record and create custom AI voices
+- 🔐 **Secure Authentication** - Email-based auth with Supabase
+- 📱 **Progressive Web App** - Install on any device (Android, iOS, Windows, Mac)
+- ☁️ **Cloud Sync** - All your data syncs automatically via Supabase
+- 🌙 **Premium Dark UI** - Glassmorphism design with smooth animations
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React 18 + Vite
+- **Backend**: Supabase (PostgreSQL + Auth)
+- **Styling**: Vanilla CSS with CSS Variables
+- **PWA**: vite-plugin-pwa
+- **Icons**: Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 16+ 
+- Supabase account
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <your-repo-url>
+cd ai_assistant
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Create a `.env` file with your Supabase credentials:
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+4. Run the database schema in your Supabase SQL editor:
+```sql
+-- Copy the contents from database/schema.sql
+```
+
+5. Start the development server:
+```bash
+npm run dev
+```
+
+## Building for Production
+
+```bash
+npm run build
+```
+
+## Deployment
+
+The app can be deployed to:
+- Vercel
+- Netlify
+- GitHub Pages
+- Any static hosting provider
+
+## Environment Variables
+
+- `VITE_SUPABASE_URL` - Your Supabase project URL
+- `VITE_SUPABASE_ANON_KEY` - Your Supabase anonymous key
+
+## License
+
+MIT
+
+## Author
+
+Built with ❤️ using Antigravity AI
