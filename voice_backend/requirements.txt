@@ -1,0 +1,16 @@
+# F5-TTS Voice Service Requirements - Python 3.14 Compatible
+# Core dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+
+# Audio processing - using latest compatible versions
+soundfile>=0.12.1
+numpy>=1.26.0
+
+# PyTorch - installed separately
+# torch and torchaudio
+
+# F5-TTS dependencies - latest versions for Python 3.14
+cached-path
+einops

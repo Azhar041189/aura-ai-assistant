@@ -1,0 +1,22 @@
+# Voice Backend - F5-TTS Service
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# F5-TTS repository
+F5-TTS/
+
+# Output files
+outputs/
+*.wav
+*.mp3
+
+# Environment
+.env
+
+# Logs
+*.log

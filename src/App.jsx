@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Layout from './components/Layout';
 import ChatWindow from './components/Chat/ChatWindow';
 import TaskManager from './components/Tasks/TaskManager';
+import VoiceAgent from './components/Voice/VoiceAgent';
 import InstallPrompt from './components/InstallPrompt';
 
 function App() {
@@ -11,7 +12,7 @@ function App() {
     <Layout activeTab={activeTab} onTabChange={setActiveTab}>
       {activeTab === 'chat' && <ChatWindow />}
       {activeTab === 'tasks' && <TaskManager />}
-      {activeTab === 'voice' && <div className="flex-center" style={{ height: '100%' }}><h2>Voice Mode Coming Soon</h2></div>}
+      {activeTab === 'voice' && <VoiceAgent />}
       <InstallPrompt />
     </Layout>
   );
